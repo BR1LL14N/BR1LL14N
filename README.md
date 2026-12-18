@@ -26,42 +26,42 @@
 
 ---
 
-## Tentang Gue
+## About Me
 
 <table>
 <tr>
 <td valign="top" width="50%">
 
-**Halo! Gue Brillian** — mahasiswa Teknik Informatika yang keracunan dunia coding sejak pertama kali ngetik `Hello World` dan langsung ngerasa jadi dewa.
+Hi, I'm **Brillian**, an Informatics Engineering student at ITATS Surabaya.
 
-Saat ini fokus ngulik **Flutter**, **React Native**, dan ekosistem backend modern. Gue percaya kode yang bagus itu kayak seni: butuh rasa, logika, dan secangkir kopi yang kuat.
+I focus on mobile and full-stack development, mainly working with **Flutter**, **React Native**, and backend services. Currently learning cloud architecture and open to project collaborations.
 
 <br/>
 
-**Sekarang lagi:**
+**Currently:**
 
-<img src="https://img.shields.io/badge/Ngulik%20Flutter%20%26%20Dart-02569B?style=flat-square&logo=flutter&logoColor=white"/><br/>
-<img src="https://img.shields.io/badge/Kuliah%20Sem%206%20di%20ITATS-764ba2?style=flat-square&logo=graduation-cap&logoColor=white"/><br/>
-<img src="https://img.shields.io/badge/Belajar%20Cloud%20Architecture-FF6C37?style=flat-square&logo=google-cloud&logoColor=white"/><br/>
-<img src="https://img.shields.io/badge/Open%20Kolaborasi%20Project-28a745?style=flat-square&logo=handshake&logoColor=white"/>
+<img alt="Flutter and Dart" src="https://img.shields.io/badge/Flutter%20%26%20Dart-02569B?style=flat-square&logo=flutter&logoColor=white"/><br/>
+<img alt="Informatics at ITATS" src="https://img.shields.io/badge/Informatics%20at%20ITATS-764ba2?style=flat-square"/><br/>
+<img alt="Cloud Architecture" src="https://img.shields.io/badge/Cloud%20Architecture-FF6C37?style=flat-square&logo=googlecloud&logoColor=white"/><br/>
+<img alt="Open to Collaborate" src="https://img.shields.io/badge/Open%20to%20Collaborate-28a745?style=flat-square"/>
 
 </td>
 <td valign="top" width="50%">
 
-**Profil Singkat:**
+**Quick Info:**
 
-<img src="https://img.shields.io/badge/Nama-M.%20Brillian%20Alif-667eea?style=flat-square&logo=person&logoColor=white"/><br/>
-<img src="https://img.shields.io/badge/Role-Mobile%20%26%20Full--Stack%20Dev-764ba2?style=flat-square&logo=code&logoColor=white"/><br/>
-<img src="https://img.shields.io/badge/Kampus-ITATS%20Surabaya-f6a623?style=flat-square&logo=university&logoColor=white"/><br/>
-<img src="https://img.shields.io/badge/Lokasi-Indonesia-e74c3c?style=flat-square&logo=location-pin&logoColor=white"/>
+<img alt="Name" src="https://img.shields.io/badge/Name-M.%20Brillian%20Alif-667eea?style=flat-square"/><br/>
+<img alt="Role" src="https://img.shields.io/badge/Role-Mobile%20%26%20Full--Stack%20Dev-764ba2?style=flat-square"/><br/>
+<img alt="University" src="https://img.shields.io/badge/University-ITATS%20Surabaya-f6a623?style=flat-square"/><br/>
+<img alt="Location" src="https://img.shields.io/badge/Location-Indonesia-e74c3c?style=flat-square"/>
 
 <br/><br/>
 
-**Fun fact:**
+**Focus Areas:**
 
-<img src="https://img.shields.io/badge/Coding%20Produktif-Jam%2011%20Malem-1a1a2e?style=flat-square&logo=moon&logoColor=white"/><br/>
-<img src="https://img.shields.io/badge/Debug%20Mode-Always%20ON-e74c3c?style=flat-square&logo=bug&logoColor=white"/><br/>
-<img src="https://img.shields.io/badge/Fuel-Kopi%20%2B%20Kode-6f4e37?style=flat-square&logo=buy-me-a-coffee&logoColor=white"/>
+<img alt="Mobile Development" src="https://img.shields.io/badge/Mobile-Flutter%20%26%20React%20Native-02569B?style=flat-square"/><br/>
+<img alt="Backend Development" src="https://img.shields.io/badge/Backend-APIs%20%26%20Databases-339933?style=flat-square"/><br/>
+<img alt="Cloud Infrastructure" src="https://img.shields.io/badge/Cloud-Architecture%20%26%20Deployment-4285F4?style=flat-square"/>
 
 </td>
 </tr>
@@ -158,5 +158,5 @@ Saat ini fokus ngulik **Flutter**, **React Native**, dan ekosistem backend moder
 ![Footer Banner](https://capsule-render.vercel.app/api?type=waving&color=gradient&height=120&section=footer)
 
 <div align="center">
-  <sub>Made with love by <a href="https://github.com/BR1LL14N">BR1LL14N</a> | Let's build something amazing together!</sub>
+  <sub>M. Brillian Alif (<a href="https://github.com/BR1LL14N">@BR1LL14N</a>)</sub>
 </div>
